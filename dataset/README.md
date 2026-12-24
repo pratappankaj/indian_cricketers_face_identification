@@ -1,0 +1,1 @@
+Training reads the supplied `indian cricketer/` directory directly. Alternatively place player subfolders here and pass `dataset` as the training path. Use only appropriately licensed images; at least 10 usable single-face images per selected class are required.

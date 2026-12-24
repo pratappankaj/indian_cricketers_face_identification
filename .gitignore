@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+indian cricketer/
+dataset/**
+!dataset/README.md
+models/*.keras
+models/keras_cache/
+models/*.weights.h5
+models/*.h5
+outputs/*
+!outputs/README.md
